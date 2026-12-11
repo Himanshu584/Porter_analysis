@@ -123,7 +123,7 @@ Porter-Delivery-Analytics/
 └── Dashboard_Screenshot.png
 ```
 
-- **[Excel analysis and dashboard](Porter_Delivery_Analysis.xlsx)** — cleaned dataset, PivotTables, and interactive dashboard.
+- **[Excel analysis and dashboard](https://github.com/Himanshu584/Porter_analysis/blob/main/porter_analysis.xlsx)** — cleaned dataset, PivotTables, and interactive dashboard.
 - **[Business case study](Porter_Business_Case_Study.docx)** — business context, findings, and recommendations.
 - **[Solution guide](Porter_Solution_Guide.docx)** — transformations, analytical methodology, and dashboard setup.
 
